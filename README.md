@@ -46,3 +46,13 @@ python main.py
 3. **UI와 플레이 흐름 개선:** 시작 화면에 조작법과 클리어 목표를 안내하고, 전투 중에는 체력과 목표까지 남은 점수를 쉽게 읽을 수 있게 합니다. 클리어·게임 오버 화면에서 결과를 보여주고 바로 재시작할 수 있도록 합니다.
 4. **테스트와 난이도 조정:** Grok을 활용해 개선안을 비교하고, 명중 효과가 한 번만 재생되는지와 재시작 시 체력·점수가 초기화되는지 검증할 테스트를 마련할 계획입니다. 처음 플레이하는 사람이 별도 설명 없이 조작법을 익히고 명중과 피격을 구분할 수 있는지 확인하며, 플레이 결과를 바탕으로 적 등장 간격과 난이도를 조정합니다.
 5. **오픈소스 v1.0 공개:** 실행 방법, 조작법, 변경 내역, 기여 방법을 문서로 정리합니다. 이미지와 음원의 재배포 조건을 확인하고, 코드의 사용·수정·재배포 조건을 명시하는 오픈소스 라이선스와 함께 GitHub에 v1.0을 릴리스할 계획입니다.
+
+## Roadmap (English)
+
+I want to build on the prototype’s core combat by improving the visuals, hit feedback, and UI. First-time players should be able to learn the controls, understand the objective, and see the result of each hit at a glance. The items below are planned, not implemented. The goal is an **open-source v1.0 release** that anyone can download, play, and modify.
+
+1. **Visual clarity:** Use distinct colors and silhouettes for the player, enemies, and projectiles. Add a brief warning where an enemy is about to spawn, and keep the background from obscuring the action.
+2. **Hit feedback:** Add a brief flash and sound when a shot hits an enemy, and use a distinct effect when the player takes damage. Check that enemies and projectiles stay easy to track when effects overlap.
+3. **UI and game flow:** Show the controls and win condition on the start screen. Make health and the points still needed to win easy to read during combat. Show the result on the victory or game-over screen and let players restart immediately.
+4. **Testing and difficulty tuning:** Use Grok to compare proposed changes and help write tests that verify hit effects trigger once per hit and that restarting resets health and score. Watch first-time players to see whether they can learn the controls without help and tell when they land a hit or take damage. Use playtest results to adjust enemy spawn intervals and difficulty.
+5. **Open-source v1.0 release:** Document how to run and play the game, what changed, and how to contribute. Check redistribution rights for images and audio, then publish v1.0 on GitHub with an open-source license covering use, modification, and redistribution of the code.
